@@ -2,187 +2,167 @@
   "treatments": [
     {
       "title": "Onderbenen",
-      "description": "Waxbehandeling voor de onderbenen voor een langdurig glad resultaat en een verzorgde uitstraling."
+      "description": "Wax voor je onderbenen."
     },
     {
       "title": "Bovenbenen",
-      "description": "Waxbehandeling voor de bovenbenen waarbij de huid zorgvuldig en zo comfortabel mogelijk wordt behandeld."
+      "description": "Wax voor je bovenbenen."
     },
     {
       "title": "Hele benen",
-      "description": "Complete waxbehandeling van boven- en onderbenen voor een egaal, glad en fris gevoel."
+      "description": "Wax voor je hele benen, boven en onder."
     },
     {
       "title": "Onderarmen",
-      "description": "Gerichte waxbehandeling van de onderarmen met aandacht voor een nette en zachte afwerking."
+      "description": "Wax voor je onderarmen."
     },
     {
       "title": "Boven armen",
-      "description": "Waxbehandeling van de bovenarmen om ongewenste haargroei op een milde en effectieve manier te verwijderen."
+      "description": "Wax voor je bovenarmen."
     },
     {
       "title": "Gehele armen",
-      "description": "Volledige waxbehandeling van beide armen voor een langdurig glad resultaat."
+      "description": "Wax voor je hele armen."
     },
     {
       "title": "Bikinilijn",
-      "description": "Nauwkeurige waxbehandeling van de bikinilijn met aandacht voor hygiëne, comfort en huidvriendelijke nazorg."
+      "description": "Wax voor de bikinilijn."
     },
     {
       "title": "Hele gezicht",
-      "description": "Waxbehandeling van meerdere zones in het gezicht voor een frisse en verzorgde uitstraling."
+      "description": "Wax voor je hele gezicht."
     },
     {
       "title": "Hele gezicht incl. wenkbrauwen",
-      "description": "Complete gezichtsbehandeling met wax, inclusief het netjes in vorm brengen van de wenkbrauwen."
+      "description": "Wax voor je hele gezicht, met je wenkbrauwen erbij."
     },
     {
       "title": "Wenkbrauwen",
-      "description": "Wenkbrauwbehandeling waarbij vorm en symmetrie worden afgestemd op jouw gezicht."
+      "description": "Je wenkbrauwen in model gewaxt."
     },
     {
       "title": "Neus",
-      "description": "Korte en gerichte waxbehandeling voor ongewenste haartjes rondom de neuszone."
+      "description": "Wax voor de haartjes in en rond je neus."
     },
     {
       "title": "Boven lip",
-      "description": "Milde waxbehandeling van de bovenlip voor een verzorgd en glad resultaat."
+      "description": "Wax voor je bovenlip."
     },
     {
       "title": "Hals",
-      "description": "Waxbehandeling van de hals met een schone, gladde afwerking passend bij jouw huidtype."
+      "description": "Wax voor je hals."
     },
     {
       "title": "Nek",
-      "description": "Gerichte waxbehandeling van de nek voor een nette uitstraling en langdurig resultaat."
+      "description": "Wax voor je nek."
     },
     {
       "title": "Oksels",
-      "description": "Waxbehandeling van de oksels voor een langdurig glad resultaat in vergelijking met scheren."
+      "description": "Wax voor je oksels. Gladder en langer glad dan scheren."
+    },
+    {
+      "title": "Bakkebaarden",
+      "description": "Wax voor je bakkebaarden."
     },
     {
       "title": "Voeten",
-      "description": "Waxbehandeling van de voeten en tenen voor een verzorgde en zachte huid."
+      "description": "Wax voor je voeten en tenen."
     },
     {
       "title": "Basis pedicure (nieuwe klanten - salon)",
-      "description": "Intake en basis pedicure in de salon, afgestemd op de conditie van je voeten en nagels."
+      "description": "Ben je nieuw? Dan start je met een basis pedicure in de salon."
     },
     {
       "title": "Ambulant (aan huis)",
-      "description": "Pedicurebehandeling aan huis voor wie liever in de eigen vertrouwde omgeving behandeld wordt."
+      "description": "Pedicure bij jou thuis, in Assendelft en omgeving."
     },
     {
       "title": "Pedicure Basis",
-      "description": "Complete basis voetverzorging met aandacht voor nagels, eelt en algemeen voetcomfort."
+      "description": "Een pedicure voor je voeten en nagels."
     },
     {
       "title": "Pedicure Basis incl. gellak",
-      "description": "Basis pedicure gecombineerd met gellak op de teennagels voor een verzorgde en langdurig mooie afwerking."
+      "description": "Basis pedicure met gellak op je teennagels."
     },
     {
       "title": "Pedicure Basis incl. waxen",
-      "description": "Basis pedicure aangevuld met een aanvullende waxbehandeling voor extra verzorging."
+      "description": "Basis pedicure met waxen erbij."
     },
     {
       "title": "Pedicure Deluxe (incl. voetbad, scrub, masker, massage)",
-      "description": "Uitgebreide pedicure met extra wellness-stappen voor ontspanning en intensieve verzorging van de voeten."
+      "description": "Basis pedicure met voetbad, scrub, masker en een kleine massage."
     },
     {
       "title": "Cosmetische pedicure",
-      "description": "Verzorgende behandeling gericht op het uiterlijk van de voeten en nagels, zonder medische ingrepen."
+      "description": "Nagels knippen en vijlen, eelt vijlen. Daarna voetcrème en nagelolie."
     },
     {
       "title": "Cosmetische pedicure Deluxe",
-      "description": "Luxe cosmetische pedicure met extra verwenmomenten voor zachte, frisse en verzorgde voeten."
+      "description": "Cosmetische pedicure met scrub, masker en een kleine massage."
     },
     {
       "title": "Voeten/tenen waxen",
-      "description": "Waxbehandeling voor voeten en tenen als losse behandeling of aanvulling op een pedicure."
+      "description": "Wax voor je voeten en tenen."
     },
     {
       "title": "Eeltpit verwijderen",
-      "description": "Gerichte behandeling om een eeltpit zorgvuldig te verlichten en loopcomfort te verbeteren."
+      "description": "Een eeltpit weghalen."
     },
     {
       "title": "Ingroeiende teennagel",
-      "description": "Behandeling van een ingroeiende teennagel met aandacht voor verlichting van druk en irritatie."
+      "description": "Hulp bij een ingroeiende teennagel."
     },
     {
       "title": "Gellak (tenen)",
-      "description": "Aanbrengen van gellak op de teennagels voor een langdurig glanzend en netjes resultaat."
+      "description": "Gellak op je teennagels."
     },
     {
       "title": "Gellak verwijderen",
-      "description": "Veilig en zorgvuldig verwijderen van bestaande gellak, met aandacht voor behoud van de natuurlijke nagel."
+      "description": "Je gellak er netjes af."
     },
     {
       "title": "Beauty Moment",
-      "description": "Ontspannende beautybehandeling voor huidverzorging en een fris, verzorgd gevoel."
-    },
-    {
-      "title": "Beauty Moment incl. infraroodlamp",
-      "description": "Beauty Moment gecombineerd met infraroodwarmte voor extra ontspanning en ondersteuning van herstel."
+      "description": "Warm voetenbad, huidanalyse en onzuiverheden weg. Dan een diepe reiniging met scrub, een masker, dagcrème en een voetenmassage."
     },
     {
       "title": "Rugpakking",
-      "description": "Verzorgende rugbehandeling met focus op reiniging, ontspanning en verzorging van de huid."
+      "description": "Voetenbad, scrub en een pakking met Dode Zee-modder. Daarna voetmassage en aloë vera olie."
     },
     {
-      "title": "Rugpakking incl. infraroodlamp (1 lamp)",
-      "description": "Rugpakking met een infraroodlamp om spieren en huid extra warmte en ontspanning te geven."
-    },
-    {
-      "title": "Rugpakking incl. infraroodlamp (2 lampen)",
-      "description": "Rugpakking met twee infraroodlampen voor intensere warmteverdeling en een diep ontspannend effect."
-    },
-    {
-      "title": "Wenkbrauwen verven incl. epileren",
-      "description": "Kleuren en in model brengen van de wenkbrauwen voor een sprekende, nette uitstraling."
-    },
-    {
-      "title": "Wimpers",
-      "description": "Wimperbehandeling afgestemd op jouw gewenste uitstraling, subtiel of meer opvallend."
-    },
-    {
-      "title": "Wimper liften",
-      "description": "Lash lift om de natuurlijke wimpers optisch langer en meer gekruld te laten lijken."
+      "title": "Wenkbrauwen verven incl. waxen/epileren",
+      "description": "Je wenkbrauwen verven, waxen of epileren."
     },
     {
       "title": "Wimpers verven",
-      "description": "Wimpers verven voor meer diepte en contrast zonder dagelijkse mascara."
+      "description": "Je wimpers verven. Dan heb je minder mascara nodig."
     },
     {
-      "title": "Wimpers liften en verven",
-      "description": "Combinatie van lift en kleuring voor een open blik en langdurig verzorgde wimpers."
+      "title": "Biab (buildergel incl. manicure)",
+      "description": "Biab op je nagels, met manicure."
+    },
+    {
+      "title": "Biab incl. gellak",
+      "description": "Biab met gellak erover, met manicure."
+    },
+    {
+      "title": "Biab incl. oude set verwijderen",
+      "description": "Je oude set eraf en een nieuwe biab erop, met manicure. Alleen voor sets die Petra zelf heeft gezet."
+    },
+    {
+      "title": "Biab/gellak verwijderen",
+      "description": "Je biab of gellak er netjes af."
+    },
+    {
+      "title": "Manicure",
+      "description": "Nagels knippen, vijlen en polijsten. Nagelriemen weg, handen scrubben, handcrème en nagelolie."
+    },
+    {
+      "title": "Manicure Deluxe",
+      "description": "Manicure met scrub en handmasker. De nagels krijgen olie met een geur naar keuze."
     },
     {
       "title": "Handpakking (scrub & masker)",
-      "description": "Verzorgende handbehandeling met scrub en masker voor zachte, gevoede en frisse handen."
-    },
-    {
-      "title": "Sessie met 1 lamp",
-      "description": "Infraroodsessie met een lamp voor gerichte warmte, ontspanning en herstelondersteuning."
-    },
-    {
-      "title": "Sessie met 2 lampen",
-      "description": "Infraroodsessie met twee lampen voor bredere warmteverdeling en intensere ontspanning."
-    },
-    {
-      "title": "Pakket 1 lamp (4 + 1)",
-      "description": "Voordeelpakket voor meerdere infraroodsessies met 1 lamp, inclusief een extra sessie."
-    },
-    {
-      "title": "Pakket 2 lampen (4 + 1)",
-      "description": "Voordeelpakket met 2 lampen voor meerdere sessies, inclusief een extra sessie."
-    },
-    {
-      "title": "Sessie 1 lamp (bij behandeling)",
-      "description": "Korte infraroodsessie met 1 lamp als aanvulling op een bestaande behandeling."
-    },
-    {
-      "title": "Sessie 2 lampen (bij behandeling)",
-      "description": "Aanvullende infraroodsessie met 2 lampen tijdens een behandeling voor extra comfort."
+      "description": "Je handen scrubben en een masker erop."
     }
   ]
 }
